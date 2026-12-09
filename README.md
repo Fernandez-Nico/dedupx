@@ -39,6 +39,26 @@ python main.py C:\Users\Admin\Downloads --delete
 
 ---
 
+### Versión en Shell (Linux / Bash)
+
+Si estás en **Linux** (o en WSL / Git Bash) y quieres ejecutar la versión en Bash sin depender de Python, usa `shell/dedupx.sh`:
+
+```bash
+# Dar permiso de ejecución una sola vez
+chmod +x shell/dedupx.sh
+
+# Analizar una carpeta y ver duplicados + top 5 archivos más pesados (modo simulación)
+./shell/dedupx.sh /ruta/a/tu/carpeta --top 5
+
+# Mover archivos duplicados sobrantes a una carpeta de cuarentena
+./shell/dedupx.sh /ruta/a/tu/carpeta --quarantine ./duplicados_cuarentena
+
+# Eliminar archivos duplicados sobrantes de forma permanente (conserva 1 copia)
+./shell/dedupx.sh /ruta/a/tu/carpeta --delete
+```
+
+> **Requisitos en Linux:** `bash`, utilidades estándar (`find`, `sort`, `awk`, `tr`, `wc`) y `sha256sum` (o `shasum`).
+
 ## Roadmap
 
 - [x] Escaneo de duplicados en 3 pasos (tamaño -> hash parcial -> SHA-256 completo)
