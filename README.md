@@ -28,13 +28,13 @@ python --version  # Requiere Python 3.10 o superior
 
 ```powershell
 # Analizar una carpeta y ver duplicados + top 5 archivos más pesados (sin borrar nada)
-python main.py C:\Users\Nico\Downloads --top 5
+python main.py C:\Users\Admin\Downloads --top 5
 
 # Mover archivos duplicados sobrantes a una carpeta de cuarentena
-python main.py C:\Users\Nico\Downloads --quarantine C:\Users\Nico\Desktop\duplicados_cuarentena
+python main.py C:\Users\Admin\Downloads --quarantine C:\Users\Admin\Desktop\duplicados_cuarentena
 
 # Eliminar archivos duplicados sobrantes de forma permanente (conserva 1 copia)
-python main.py C:\Users\Nico\Downloads --delete
+python main.py C:\Users\Admin\Downloads --delete
 ```
 
 ---
